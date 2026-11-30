@@ -1,47 +1,52 @@
-# Hi, I'm Poojitha! 👋
+# G. Siva Sai Poojitha
 
-🎓 Computer Science Undergraduate at IIIT Manipur
+### Software Engineering | Artificial Intelligence & Machine Learning
 
-💻 Aspiring Software Engineer | Exploring AI & Machine Learning
+Computer Science undergraduate at **IIIT Manipur**, passionate about problem-solving, software development, and building intelligent applications.
 
-I enjoy learning new technologies, solving problems, and building practical projects.
-
-## 🚀 About Me
-
-- 🌱 Currently learning Data Structures & Algorithms using C++
-- 🤖 Exploring Artificial Intelligence and Machine Learning
-- 📊 Learning Python, NumPy, Pandas and Scikit-learn
-- 💡 Interested in building useful software and AI-powered applications
-- 🎯 Working towards becoming a strong Software and AI/ML Engineer
-
-## 🛠️ Technologies
-
-**Programming:** C, C++, Python, JavaScript
-
-**Web Development:** HTML, CSS, JavaScript
-
-**AI & Data Science:** Python, NumPy, Pandas, Scikit-learn *(learning)*
-
-**Tools:** Git, GitHub, VS Code, Streamlit
-
-## 📌 Featured Projects
-
-- 🎬 Movie Recommendation System
-- 📚 Research Paper Semantic Search Engine
-- 📊 DSA Algorithm Analyzer
-- 💼 Placement Tracker Pro
-- 🗂️ Student Record Manager
-- 📖 Library Management System
-
-## 🧠 Coding Profiles
-
-- LeetCode: Poojitha-30-g
-- GitHub: Poojitha-30-g
-
-## 📫 Connect With Me
-
-- LinkedIn: https://www.linkedin.com/in/poojitha-30-g/
+Currently exploring Machine Learning, strengthening DSA in C++, and developing practical projects using Python and modern technologies.
 
 ---
 
-✨ Learning consistently, building projects, and improving every day!
+### Currently Learning
+- Data Structures & Algorithms — C++
+- Python for Data Science
+- Machine Learning & Scikit-learn
+- Software Development and Problem Solving
+
+### Currently Working On
+- Building practical AI/ML applications
+- Improving my DSA problem-solving skills
+- Developing and documenting projects
+- Strengthening my GitHub portfolio
+
+### Featured Projects
+| Project | Description | Technologies |
+|---|---|---|
+| [Research Paper Semantic Search](YOUR_REPO_LINK) | Semantic search for research papers | Python, Streamlit, Sentence Transformers |
+| [Movie Recommendation System](YOUR_REPO_LINK) | Content-based movie recommendations | Python, Streamlit, Scikit-learn |
+| [DSA Algorithm Analyzer](YOUR_REPO_LINK) | Interactive algorithm visualization | HTML, CSS, JavaScript |
+| [Placement Tracker Pro](YOUR_REPO_LINK) | Placement activity management | JavaScript |
+| [Student Record Manager](YOUR_REPO_LINK) | Student record management application | C |
+| [Library Management System](YOUR_REPO_LINK) | Library management application | Python |
+
+### Technical Skills
+
+**Languages:** C · C++ · Python · JavaScript
+
+**Web:** HTML · CSS · JavaScript
+
+**AI/ML & Data Science:** NumPy · Pandas · Scikit-learn
+
+**Tools:** Git · GitHub · VS Code · Streamlit
+
+### Coding Profiles
+- [LeetCode](https://leetcode.com/u/Poojitha-30-g/)
+- [GitHub](https://github.com/Poojitha-30-g)
+
+### Connect With Me
+- [LinkedIn](https://leetcode.com/u/Poojitha-30-g/)
+
+---
+
+*Learning consistently. Building thoughtfully. Improving continuously.*
