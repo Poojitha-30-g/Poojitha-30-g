@@ -1,4 +1,4 @@
-# G. Siva Sai Poojitha
+# G.Siva Sai Poojitha
 
 ### Software Engineering | Artificial Intelligence & Machine Learning
 
