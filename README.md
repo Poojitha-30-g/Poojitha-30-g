@@ -1,26 +1,44 @@
-# G.Siva Sai Poojitha
+# G. Siva Sai Poojitha
 
 ### Software Engineering | Artificial Intelligence & Machine Learning
 
-Computer Science undergraduate at **IIIT Manipur**, interested in software development, problem-solving and building practical AI-powered applications.
+Computer Science undergraduate at **IIIT Manipur**, interested in software development, problem-solving and building practical applications that solve real student and workplace problems.
 
-I enjoy learning core computer science concepts, developing projects and continuously improving my technical skills.
+I enjoy learning core computer science concepts, developing projects, and continuously improving my technical skills through consistent practice.
+
+---
+
+## Featured Projects
+
+| Project | What it does | Technologies |
+|---|---|---|
+| **[RepoProof](https://github.com/Poojitha-30-g/RepoProof)** · [Live Demo](https://repoproof.onrender.com) | GitHub project verification and recruiter-readiness analyzer that checks README quality, live demo, tests, deployment files and recent activity, then gives a transparent score with a fix checklist. | Python, Flask, GitHub REST API, SQLite |
+| **[NoticeMitra](https://github.com/Poojitha-30-g/NoticeMitra)** · [Live Demo](https://noticemitra.onrender.com) | Multilingual campus notice intelligence system that extracts notice type, deadline, department, required action and urgency, with deadline dashboard, search and calendar download. | Python, Flask, TF-IDF, SQLite |
+| **[PlantDesk](https://github.com/Poojitha-30-g/PlantDesk-Steel-Plant-Management)** | Steel plant inventory and production management system developed during my DBMS training at RINL Visakhapatnam Steel Plant, tracking suppliers, purchase orders, quality inspection and stock movement. | Python, Flask, SQLAlchemy, SQLite |
+| **[Research Paper Semantic Search](https://github.com/Poojitha-30-g/research-paper-semantic-search)** | Semantic search engine over research papers using embeddings and cosine similarity, with keyword search comparison. | Python, Sentence Transformers, Streamlit |
+
+---
+
+## Experience
+
+**DBMS Intern — RINL Visakhapatnam Steel Plant, IT & ERP Department**  
+Developed PlantDesk, an inventory and production management prototype covering suppliers, materials, purchase orders, goods receipt, quality inspection, stock transactions and production consumption.
 
 ---
 
 ## Currently Learning
 
 - Data Structures & Algorithms using C++
-- Python for Data Science
+- Python for software development and data science
 - Machine Learning fundamentals
 - NumPy, Pandas and Scikit-learn
-- Software Development
+- Backend development with Flask and REST APIs
 
 ## Currently Working On
 
-- Strengthening problem-solving skills through LeetCode and Striver's A2Z DSA Sheet
+- Strengthening problem-solving through LeetCode and Striver's A2Z DSA Sheet
+- Building deployed, recruiter-ready projects with clean documentation
 - Learning Machine Learning and its practical applications
-- Developing AI/ML projects using Python
 - Improving existing projects and maintaining consistent GitHub contributions
 
 ## Looking to Collaborate On
@@ -28,15 +46,7 @@ I enjoy learning core computer science concepts, developing projects and continu
 - Beginner-friendly open-source projects
 - Python and Machine Learning projects
 - Software development projects
-- Data Structures and Algorithms
-
-## Ask Me About
-
-- C and C++ fundamentals
-- Python fundamentals
-- HTML, CSS and JavaScript
-- Data Structures and Algorithms
-- Academic and personal projects
+- Data Structures and Algorithms practice
 
 ---
 
@@ -44,53 +54,40 @@ I enjoy learning core computer science concepts, developing projects and continu
 
 **Programming Languages**
 
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 
 **Web Development**
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
 
 **AI & Data Science — Learning**
 
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
 
-**Tools**
+**Tools & Deployment**
 
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-
----
-
-## GitHub Statistics
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Poojitha-30-g&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" height="165" />
-  <img src="https://streak-stats.demolab.com?user=Poojitha-30-g&theme=tokyonight&hide_border=true" height="165" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Poojitha-30-g&layout=compact&theme=tokyonight&hide_border=true" height="165" />
-</p>
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
+![Render](https://img.shields.io/badge/Render-46E3B7?style=flat-square&logo=render&logoColor=white)
 
 ---
 
-## Featured Projects
+## Core Areas
 
-| Project | Description | Technologies |
-|---|---|---|
-| [DSA Algorithm Analyzer](https://github.com/Poojitha-30-g/DSA-Algorithm-Analyzer) | Interactive DSA algorithm analyzer and visualizer. | HTML, CSS, JavaScript |
-| [Movie Recommendation System](https://github.com/Poojitha-30-g/movie-recommendation-system) | ML-based movie recommendation application. | Python, Streamlit |
-| [Placement Tracker Pro](https://github.com/Poojitha-30-g/Placement-Tracker-Pro) | Application for organizing placement-related activities. | JavaScript |
-| [Student Record Manager](https://github.com/Poojitha-30-g/Student-Record-Manager) | CLI-based student record manager with CRUD operations and file handling. | C |
-| [Library Management System](https://github.com/Poojitha-30-g/library-se) | Library book management system developed as a software engineering assignment. | Python |
+- Data Structures & Algorithms
+- Database Management Systems
+- Object-Oriented Programming
+- Operating Systems
+- REST APIs and backend development
 
 ---
 
@@ -99,13 +96,10 @@ I enjoy learning core computer science concepts, developing projects and continu
 - [LeetCode](https://leetcode.com/u/Poojitha-30-g/)
 - [GitHub](https://github.com/Poojitha-30-g)
 
-## Connect With Me
+## Connect
 
-- [LinkedIn](https://www.linkedin.com/in/poojitha-30-g/)
 - [GitHub](https://github.com/Poojitha-30-g)
 
 ---
 
-<p align="center">
-  <i>Learning, building and improving — one project at a time.</i>
-</p>
+*Learning, building and improving — one project at a time.*
