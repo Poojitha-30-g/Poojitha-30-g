@@ -15,8 +15,7 @@ I enjoy learning core computer science concepts, developing projects, and contin
 | **[RepoProof](https://github.com/Poojitha-30-g/RepoProof)** · [Live Demo](https://repoproof.onrender.com) | GitHub project verification and recruiter-readiness analyzer that checks README quality, live demo, tests, deployment files and recent activity, then gives a transparent score with a fix checklist. | Python, Flask, GitHub REST API, SQLite |
 | **[NoticeMitra](https://github.com/Poojitha-30-g/NoticeMitra)** · [Live Demo](https://noticemitra.onrender.com) | Multilingual campus notice intelligence system that extracts notice type, deadline, department, required action and urgency, with deadline dashboard, search and calendar download. | Python, Flask, TF-IDF, SQLite |
 | **[PlantDesk](https://github.com/Poojitha-30-g/PlantDesk-Steel-Plant-Management)** · [Live Demo](https://plantdesk-steel-plant-management.onrender.com) | Steel plant inventory and production management system developed during my DBMS training at RINL Visakhapatnam Steel Plant, tracking suppliers, purchase orders, quality inspection and stock movement. | Python, Flask, SQLAlchemy, SQLite |
-| **[Research Paper Semantic Search](https://github.com/Poojitha-30-g/research-paper-semantic-search)** · [Live Demo](ADD_YOUR_LIVE_DEMO_URL_HERE) | Semantic search engine over research papers using embeddings and cosine similarity, with keyword search comparison. | Python, Sentence Transformers, Streamlit |
-
+| **[Research Paper Semantic Search](https://github.com/Poojitha-30-g/research-paper-semantic-search)** · [Live Demo](https://paperlens-ai-poojitha.streamlit.app/) | Semantic search engine over research papers using embeddings and cosine similarity, with keyword search comparison. | Python, Sentence Transformers, TF-IDF, Streamlit |
 ---
 
 ## Experience
