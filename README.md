@@ -35,7 +35,7 @@ Developed PlantDesk, an inventory and production management prototype covering s
 
 ## Currently Working On
 
-- Strengthening problem-solving through LeetCode and Striver's A2Z DSA Sheet
+- Strengthening problem-solving through LeetCode
 - Building deployed, recruiter-ready projects with clean documentation
 - Learning Machine Learning and its practical applications
 - Improving existing projects and maintaining consistent GitHub contributions
